@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "attemptedAt": "2026-11-28T16:46:06Z",
-  "lastSuccessfulAt": "2026-11-28T16:46:06Z",
+  "attemptedAt": "2026-11-29T16:45:18Z",
+  "lastSuccessfulAt": "2026-11-29T16:45:18Z",
   "sources": {
     "Greenhouse/wizinc": {
       "success": true,
@@ -10,10 +10,11 @@
       "duplicates": 1,
       "added": 0,
       "excluded": {
-        "unrelated_title": 86,
+        "unrelated_title": 85,
         "location_outside_israel_or_unknown": 6,
         "no_relevant_duties": 1,
         "assistant_title": 3,
+        "no_relevant_office_duties": 1,
         "product_marketing": 3
       }
     },
@@ -30,12 +31,12 @@
     },
     "Greenhouse/catonetworks": {
       "success": true,
-      "read": 117,
+      "read": 118,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 110,
+        "unrelated_title": 111,
         "product_marketing": 3,
         "location_outside_israel_or_unknown": 3,
         "no_relevant_duties": 1
@@ -53,12 +54,12 @@
     },
     "Greenhouse/riskified": {
       "success": true,
-      "read": 46,
+      "read": 45,
       "matched": 1,
       "duplicates": 1,
       "added": 0,
       "excluded": {
-        "unrelated_title": 42,
+        "unrelated_title": 41,
         "location_outside_israel_or_unknown": 1,
         "no_relevant_duties": 1,
         "product_marketing": 1
@@ -66,24 +67,24 @@
     },
     "Greenhouse/similarweb": {
       "success": true,
-      "read": 57,
-      "matched": 1,
-      "duplicates": 1,
+      "read": 55,
+      "matched": 0,
+      "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 54,
+        "unrelated_title": 53,
         "location_outside_israel_or_unknown": 1,
         "no_relevant_duties": 1
       }
     },
     "Greenhouse/appsflyer": {
       "success": true,
-      "read": 52,
+      "read": 49,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 48,
+        "unrelated_title": 45,
         "location_outside_israel_or_unknown": 4
       }
     },
@@ -119,12 +120,12 @@
     },
     "Ashby/mend-io": {
       "success": true,
-      "read": 9,
+      "read": 10,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 7,
+        "unrelated_title": 8,
         "location_outside_israel_or_unknown": 1,
         "product_marketing": 1
       }
@@ -154,12 +155,12 @@
     },
     "Ashby/chamelio": {
       "success": true,
-      "read": 16,
+      "read": 15,
       "matched": 1,
       "duplicates": 1,
       "added": 0,
       "excluded": {
-        "unrelated_title": 13,
+        "unrelated_title": 12,
         "product_marketing": 1,
         "no_relevant_duties": 1
       }
@@ -231,12 +232,12 @@
     },
     "Greenhouse/gongio": {
       "success": true,
-      "read": 82,
+      "read": 81,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 77,
+        "unrelated_title": 76,
         "location_outside_israel_or_unknown": 4,
         "product_marketing": 1
       }
@@ -252,24 +253,24 @@
     },
     "Greenhouse/elastic": {
       "success": true,
-      "read": 369,
+      "read": 376,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 353,
+        "unrelated_title": 360,
         "location_outside_israel_or_unknown": 15,
         "product_marketing": 1
       }
     },
     "Greenhouse/jfrog": {
       "success": true,
-      "read": 82,
+      "read": 85,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 74,
+        "unrelated_title": 77,
         "product_marketing": 4,
         "location_outside_israel_or_unknown": 3,
         "no_relevant_duties": 1
@@ -364,12 +365,12 @@
     },
     "Greenhouse/cymulate": {
       "success": true,
-      "read": 9,
+      "read": 8,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 8,
+        "unrelated_title": 7,
         "no_relevant_duties": 1
       }
     },
@@ -395,7 +396,7 @@
       "board": "wizinc",
       "sourceId": 4621708006,
       "discoveredAt": "2026-11-19T17:01:20Z",
-      "verifiedAt": "2026-11-28T16:46:06Z",
+      "verifiedAt": "2026-11-29T16:45:18Z",
       "publishedAt": "2025-12-01T04:31:36-05:00",
       "employmentType": null,
       "workSchedule": null,
@@ -448,7 +449,7 @@
       "board": "pointfive",
       "sourceId": "190902b0-2224-43d6-a06c-b37976c6f05d",
       "discoveredAt": "2026-11-26T17:04:28Z",
-      "verifiedAt": "2026-11-28T16:46:06Z",
+      "verifiedAt": "2026-11-29T16:45:18Z",
       "publishedAt": "2026-11-01T13:46:24.214+00:00",
       "employmentType": null,
       "workSchedule": "FullTime",
@@ -476,7 +477,7 @@
       "board": "airslate",
       "sourceId": "65b92dec-8594-4b9e-afb0-59d79450f1ca",
       "discoveredAt": "2026-11-16T11:20:50Z",
-      "verifiedAt": "2026-11-28T16:46:06Z",
+      "verifiedAt": "2026-11-29T16:45:18Z",
       "publishedAt": null,
       "employmentType": null,
       "workSchedule": "Full-time",
@@ -504,7 +505,7 @@
       "board": "chamelio",
       "sourceId": "301a34e9-b79e-41ac-8f1f-d72381592196",
       "discoveredAt": "2026-11-16T09:09:40Z",
-      "verifiedAt": "2026-11-28T16:46:06Z",
+      "verifiedAt": "2026-11-29T16:45:18Z",
       "publishedAt": "2026-11-16T09:05:36.792+00:00",
       "employmentType": null,
       "workSchedule": "PartTime",
@@ -557,7 +558,7 @@
       "board": "eleoshealth",
       "sourceId": 4934726101,
       "discoveredAt": "2026-11-15T15:33:57Z",
-      "verifiedAt": "2026-11-28T16:46:06Z",
+      "verifiedAt": "2026-11-29T16:45:18Z",
       "publishedAt": "2026-07-22T09:02:07-04:00",
       "employmentType": null,
       "workSchedule": null,
@@ -601,7 +602,7 @@
       "workCondition": "This position is part-time (50%) and requires on-site presence 5 days a week in half-day shifts.",
       "score": 85,
       "match": "כותרת המשרה מצביעים על זיקה לתחום חוויית עובד, מעורבות עובדים ותפעול (75 נקודות) והמיקום במרכז (10 נקודות).",
-      "active": true
+      "active": false
     },
     {
       "id": "c381fc8f7c4f9d0b1d6e1907",
@@ -613,7 +614,7 @@
       "board": "semperis",
       "sourceId": "71a75c54-c53c-41bc-bbae-4109f0858009",
       "discoveredAt": "2026-11-15T15:33:57Z",
-      "verifiedAt": "2026-11-28T16:46:06Z",
+      "verifiedAt": "2026-11-29T16:45:18Z",
       "publishedAt": "2026-11-01T07:50:54.551+00:00",
       "employmentType": "החלפה לחופשת לידה",
       "workSchedule": "FullTime",
@@ -641,7 +642,7 @@
       "board": "semperis",
       "sourceId": "71d4c46d-70bb-4de7-9e51-bc19181a157a",
       "discoveredAt": "2026-11-15T15:33:57Z",
-      "verifiedAt": "2026-11-28T16:46:06Z",
+      "verifiedAt": "2026-11-29T16:45:18Z",
       "publishedAt": "2026-10-20T17:53:13.842+00:00",
       "employmentType": null,
       "workSchedule": "FullTime",
@@ -694,7 +695,7 @@
       "board": "riskified",
       "sourceId": 8938980002,
       "discoveredAt": "2026-11-24T17:01:59Z",
-      "verifiedAt": "2026-11-28T16:46:06Z",
+      "verifiedAt": "2026-11-29T16:45:18Z",
       "publishedAt": "2026-11-24T11:08:05-05:00",
       "employmentType": null,
       "workSchedule": null,
@@ -716,7 +717,7 @@
   "lastExecution": {
     "trigger": "scheduled",
     "outcome": "succeeded",
-    "finishedAt": "2026-11-28T16:46:12Z",
-    "runId": "2dff964c-8dbd-4eba-8d10-cd669b33ec6f"
+    "finishedAt": "2026-11-29T16:45:24Z",
+    "runId": "0ea040b0-77f7-4552-bbf4-473d14f8495e"
   }
 }
