@@ -24,7 +24,7 @@ RESPONSIBILITY = /\b(?:manage|coordinate|lead|create|produce|write|develop|own|o
 DUTY_RULES = [
   [6, /public diplomacy|public awareness campaigns|public advocacy campaigns|hasbara|הסברה|דוברות/i],
   [1, /internal communications?|employee communications?|employee newsletters?|תקשורת פנים/i],
-  [0, /employee (experience|engagement|welfare|lifecycle|events|services|wellbeing)|(?:company|office|team|employee|internal) events|team[ -]building|(?:workplace|company|organizational) culture|culture initiatives|onboarding|offboarding|חווי[יי]?ת עובד|רווחת עובד|אירועי (?:חברה|עובדים|צוות)|קליטת עובדים|תרבות ארגונית/i],
+  [0, /employee (experience|engagement|welfare|lifecycle|events|services|wellbeing|onboarding|offboarding)|(?:company|office|team|employee|internal) events|team[ -]building|(?:workplace|company|organizational) culture|culture initiatives|חווי[יי]?ת עובד|רווחת עובד|אירועי (?:חברה|עובדים|צוות)|קליטת עובדים|תרבות ארגונית/i],
   [3, /social media|content creation|content strategy|website content|creative content|storytelling|copywriting|newsletters|סושיאל|יצירת תוכן/i],
   [4, /employer brand|marketing operations|(?:coordinate|manage|create|execute) marketing campaigns|marketing automation|מיתוג מעסיק|תפעול שיווק/i],
   [5, /people operations|hr operations|HRIS|משאבי אנוש/i]
@@ -131,7 +131,11 @@ def job_from(raw, source, timestamp, excluded = Hash.new(0))
       next false if rule && ![0, 1, 3].include?(index)
       next false if inferred_from_description && index == 5 && !title.match?(/\b(?:people|hr|human resources)\b/i)
 
-      evidence = candidates.find { |line| line.match?(pattern) }
+      evidence = candidates.find do |line|
+        line.match?(pattern) ||
+          (index == 0 && (rule.equal?(RULES[2]) || title.match?(/\b(?:people|hr|human resources)\b/i)) &&
+            line.match?(/\b(?:onboarding|offboarding)\b/i))
+      end
     end
     # Office titles can also fit through responsibility for vendors, facilities or office logistics.
     office_operations = rule.equal?(RULES[2]) && candidates.any? do |line|
