@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "attemptedAt": "2026-11-29T16:45:18Z",
-  "lastSuccessfulAt": "2026-11-29T16:45:18Z",
+  "attemptedAt": "2026-11-30T17:00:03Z",
+  "lastSuccessfulAt": "2026-11-30T17:00:03Z",
   "sources": {
     "Greenhouse/wizinc": {
       "success": true,
-      "read": 100,
+      "read": 96,
       "matched": 1,
       "duplicates": 1,
       "added": 0,
       "excluded": {
-        "unrelated_title": 85,
+        "unrelated_title": 81,
         "location_outside_israel_or_unknown": 6,
         "no_relevant_duties": 1,
         "assistant_title": 3,
@@ -36,43 +36,43 @@
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 111,
+        "unrelated_title": 110,
         "product_marketing": 3,
-        "location_outside_israel_or_unknown": 3,
-        "no_relevant_duties": 1
+        "no_relevant_duties": 2,
+        "location_outside_israel_or_unknown": 3
       }
     },
     "Greenhouse/forter": {
       "success": true,
-      "read": 19,
+      "read": 20,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 19
+        "unrelated_title": 20
       }
     },
     "Greenhouse/riskified": {
       "success": true,
       "read": 45,
-      "matched": 1,
-      "duplicates": 1,
+      "matched": 0,
+      "duplicates": 0,
       "added": 0,
       "excluded": {
         "unrelated_title": 41,
         "location_outside_israel_or_unknown": 1,
-        "no_relevant_duties": 1,
+        "no_relevant_duties": 2,
         "product_marketing": 1
       }
     },
     "Greenhouse/similarweb": {
       "success": true,
-      "read": 55,
+      "read": 54,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 53,
+        "unrelated_title": 52,
         "location_outside_israel_or_unknown": 1,
         "no_relevant_duties": 1
       }
@@ -94,7 +94,8 @@
       "matched": 0,
       "duplicates": 0,
       "added": 0,
-      "excluded": {}
+      "excluded": {
+      }
     },
     "Ashby/semperis": {
       "success": true,
@@ -131,35 +132,35 @@
     },
     "Greenhouse/eleoshealth": {
       "success": true,
-      "read": 19,
+      "read": 18,
       "matched": 1,
       "duplicates": 1,
       "added": 0,
       "excluded": {
-        "unrelated_title": 16,
+        "unrelated_title": 15,
         "location_outside_israel_or_unknown": 1,
         "product_marketing": 1
       }
     },
     "Greenhouse/honeycombinsurance": {
       "success": true,
-      "read": 15,
+      "read": 14,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 13,
+        "unrelated_title": 12,
         "location_outside_israel_or_unknown": 2
       }
     },
     "Ashby/chamelio": {
       "success": true,
-      "read": 15,
+      "read": 16,
       "matched": 1,
       "duplicates": 1,
       "added": 0,
       "excluded": {
-        "unrelated_title": 12,
+        "unrelated_title": 13,
         "product_marketing": 1,
         "no_relevant_duties": 1
       }
@@ -189,33 +190,34 @@
     },
     "Greenhouse/neosecurityinc": {
       "success": true,
-      "read": 18,
+      "read": 17,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "location_outside_israel_or_unknown": 3,
+        "location_outside_israel_or_unknown": 2,
         "unrelated_title": 15
       }
     },
     "Greenhouse/torq": {
       "success": true,
-      "read": 33,
+      "read": 34,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 33
+        "unrelated_title": 33,
+        "location_outside_israel_or_unknown": 1
       }
     },
     "Greenhouse/axonius": {
       "success": true,
-      "read": 19,
+      "read": 18,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 17,
+        "unrelated_title": 16,
         "product_marketing": 1,
         "assistant_title": 1
       }
@@ -226,16 +228,17 @@
       "matched": 0,
       "duplicates": 0,
       "added": 0,
-      "excluded": {}
+      "excluded": {
+      }
     },
     "Greenhouse/gongio": {
       "success": true,
-      "read": 81,
+      "read": 78,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 76,
+        "unrelated_title": 73,
         "location_outside_israel_or_unknown": 4,
         "product_marketing": 1
       }
@@ -246,17 +249,18 @@
       "matched": 0,
       "duplicates": 0,
       "added": 0,
-      "excluded": {}
+      "excluded": {
+      }
     },
     "Greenhouse/elastic": {
       "success": true,
-      "read": 376,
+      "read": 374,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
         "unrelated_title": 360,
-        "location_outside_israel_or_unknown": 15,
+        "location_outside_israel_or_unknown": 13,
         "product_marketing": 1
       }
     },
@@ -285,12 +289,12 @@
     },
     "Greenhouse/fireblocks": {
       "success": true,
-      "read": 37,
+      "read": 36,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 31,
+        "unrelated_title": 30,
         "no_relevant_duties": 2,
         "location_outside_israel_or_unknown": 1,
         "product_marketing": 3
@@ -298,12 +302,12 @@
     },
     "Greenhouse/taboola": {
       "success": true,
-      "read": 39,
+      "read": 33,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 34,
+        "unrelated_title": 28,
         "location_outside_israel_or_unknown": 4,
         "no_relevant_duties": 1
       }
@@ -341,12 +345,12 @@
     },
     "Lever/Zadara": {
       "success": true,
-      "read": 9,
+      "read": 10,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 9
+        "unrelated_title": 10
       }
     },
     "Greenhouse/island": {
@@ -373,9 +377,9 @@
     },
     "Ashby/pointfive": {
       "success": true,
-      "read": 9,
-      "matched": 1,
-      "duplicates": 1,
+      "read": 8,
+      "matched": 0,
+      "duplicates": 0,
       "added": 0,
       "excluded": {
         "unrelated_title": 8
@@ -393,7 +397,7 @@
       "board": "wizinc",
       "sourceId": 4621708006,
       "discoveredAt": "2026-11-19T17:01:20Z",
-      "verifiedAt": "2026-11-29T16:45:18Z",
+      "verifiedAt": "2026-11-30T17:00:03Z",
       "publishedAt": "2025-12-01T04:31:36-05:00",
       "employmentType": null,
       "workSchedule": null,
@@ -402,7 +406,9 @@
       "website": "https://www.wiz.io/",
       "category": "תוכן וסושיאל",
       "summary": "We are looking for a Brand Designer Lead. In this role, you will oversee the creation of marketing materials across various fields, from strategic brand initiatives, presentations, and collaterals to booth designs for global events, social media, and Wiz-relat Lead, mentor, and inspire a team of brand designers, fostering a culture of creative excellence, collaboration, and continuous growth.",
-      "notices": [],
+      "notices": [
+
+      ],
       "requirements": null,
       "workCondition": null,
       "score": 75,
@@ -460,7 +466,7 @@
       "workCondition": null,
       "score": 85,
       "match": "כותרת המשרה מצביעים על זיקה לתחום תוכן, עיצוב ושיווק דיגיטלי (75 נקודות) והמיקום במרכז (10 נקודות).",
-      "active": true
+      "active": false
     },
     {
       "id": "96f9d711901024e5ccb2fe82",
@@ -472,7 +478,7 @@
       "board": "airslate",
       "sourceId": "65b92dec-8594-4b9e-afb0-59d79450f1ca",
       "discoveredAt": "2026-11-16T11:20:50Z",
-      "verifiedAt": "2026-11-29T16:45:18Z",
+      "verifiedAt": "2026-11-30T17:00:03Z",
       "publishedAt": null,
       "employmentType": null,
       "workSchedule": "Full-time",
@@ -481,7 +487,9 @@
       "website": "https://www.airslate.com/",
       "category": "תוכן וסושיאל",
       "summary": "As Senior Content Manager, you will own content end to end, from brief to production, publishing, and optimization, working closely with the Principal Product Marketing Manager with direct line of sight into product strategy and launches. What you'll be working on:",
-      "notices": [],
+      "notices": [
+
+      ],
       "requirements": null,
       "workCondition": null,
       "score": 85,
@@ -498,7 +506,7 @@
       "board": "chamelio",
       "sourceId": "301a34e9-b79e-41ac-8f1f-d72381592196",
       "discoveredAt": "2026-11-16T09:09:40Z",
-      "verifiedAt": "2026-11-29T16:45:18Z",
+      "verifiedAt": "2026-11-30T17:00:03Z",
       "publishedAt": "2026-11-16T09:05:36.792+00:00",
       "employmentType": null,
       "workSchedule": "PartTime",
@@ -551,7 +559,7 @@
       "board": "eleoshealth",
       "sourceId": 4934726101,
       "discoveredAt": "2026-11-15T15:33:57Z",
-      "verifiedAt": "2026-11-29T16:45:18Z",
+      "verifiedAt": "2026-11-30T17:00:03Z",
       "publishedAt": "2026-07-22T09:02:07-04:00",
       "employmentType": null,
       "workSchedule": null,
@@ -560,7 +568,9 @@
       "website": "https://eleos.health/",
       "category": "חוויית עובד ותרבות",
       "summary": "Support key People processes including performance management, compensation cycles, talent reviews, engagement, and organizational changes. Help keep the People team’s priorities and projects organized, visible, and moving forward.",
-      "notices": [],
+      "notices": [
+
+      ],
       "requirements": "4+ years of experience in People Operations, HR Operations, project management, business operations, or a similar role. Exceptional organization and follow-through — you naturally keep track of details, owners, deadlines, and next steps.",
       "workCondition": null,
       "score": 85,
@@ -586,7 +596,9 @@
       "website": "https://www.similarweb.com/",
       "category": "חוויית עובד ותרבות",
       "summary": "Oversee the employee journey, addressing both professional and personal aspects to ensure a well-rounded and fulfilling experience, including full employee lifecycle management (from onboarding to offboarding). Manage ongoing employee experience touchpoints, including support for employees through meaningful life moments—from joyful occasions such as birthdays, weddings, and newborns to more sensitive times like illness and condolences - ensuring care, empathy, and a",
-      "notices": [],
+      "notices": [
+
+      ],
       "requirements": "At least 1 year of relevant experience as an Employee Experience Specialist and/or HR Administrator – advantage for experience in the high-tech industry. Flexibility and the ability to work in a fast-paced, entrepreneurial, and demanding environment.",
       "workCondition": "This position is part-time (50%) and requires on-site presence 5 days a week in half-day shifts.",
       "score": 85,
@@ -603,7 +615,7 @@
       "board": "semperis",
       "sourceId": "71a75c54-c53c-41bc-bbae-4109f0858009",
       "discoveredAt": "2026-11-15T15:33:57Z",
-      "verifiedAt": "2026-11-29T16:45:18Z",
+      "verifiedAt": "2026-11-30T17:00:03Z",
       "publishedAt": "2026-11-01T07:50:54.551+00:00",
       "employmentType": "החלפה לחופשת לידה",
       "workSchedule": "FullTime",
@@ -612,7 +624,9 @@
       "website": "https://semperis.com/",
       "category": "חוויית עובד ותרבות",
       "summary": "Support employee lifecycle processes, including onboarding, offboarding, employee changes, and documentation. We’re looking for an HR Generalist for a 12-month maternity leave replacement who brings together a strong people focus and a solid HR Operations mindset. In this role, you will support employees and managers with day-to-day HR needs while also taking ownershi",
-      "notices": [],
+      "notices": [
+
+      ],
       "requirements": "3+ years of experience in a similar role: Experience providing employee-focused HR support across the employee lifecycle.",
       "workCondition": null,
       "score": 75,
@@ -629,7 +643,7 @@
       "board": "semperis",
       "sourceId": "71d4c46d-70bb-4de7-9e51-bc19181a157a",
       "discoveredAt": "2026-11-15T15:33:57Z",
-      "verifiedAt": "2026-11-29T16:45:18Z",
+      "verifiedAt": "2026-11-30T17:00:03Z",
       "publishedAt": "2026-10-20T17:53:13.842+00:00",
       "employmentType": null,
       "workSchedule": "FullTime",
@@ -638,7 +652,9 @@
       "website": "https://semperis.com/",
       "category": "ניהול משרד ותפעול מקום העבודה",
       "summary": "We are looking for a highly organized and resourceful Office Manager to oversee all aspects of office operations and logistics. You will manage vendor relationships, facilities, supplies, employee services, and ensure that the office runs efficiently across mu Oversee day-to-day office operations, including supplies, equipment, and catering",
-      "notices": [],
+      "notices": [
+
+      ],
       "requirements": null,
       "workCondition": "Location: Israel – Onsite Ramat Gan- 5 days per week",
       "score": 85,
@@ -689,7 +705,9 @@
       "website": "https://www.riskified.com/",
       "category": "חוויית עובד ותרבות",
       "summary": "Coordinate sales enablement for partners and internal teams: playbooks, collateral, training and onboarding materials. As Partner Operations Manager, you’ll run the day-to-day operating engine of Riskified’s global Partnerships team. You’ll own the processes that keep our partner business moving, from opportunity tracking and reporting to contracting, revenue share and enablem",
-      "notices": [],
+      "notices": [
+
+      ],
       "requirements": "Must-Have Experience 4+ years in revenue operations, partner operations, sales operations or business operations, ideally in B2B SaaS, payments or fintech.",
       "workCondition": null,
       "score": 75,
@@ -700,7 +718,7 @@
   "lastExecution": {
     "trigger": "scheduled",
     "outcome": "succeeded",
-    "finishedAt": "2026-11-29T16:45:24Z",
-    "runId": "0ea040b0-77f7-4552-bbf4-473d14f8495e"
+    "finishedAt": "2026-11-30T17:00:11Z",
+    "runId": "c62c7960-4086-44bb-af38-9be1b62be0d0"
   }
 }
