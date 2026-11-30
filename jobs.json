@@ -94,8 +94,7 @@
       "matched": 0,
       "duplicates": 0,
       "added": 0,
-      "excluded": {
-      }
+      "excluded": {}
     },
     "Ashby/semperis": {
       "success": true,
@@ -227,8 +226,7 @@
       "matched": 0,
       "duplicates": 0,
       "added": 0,
-      "excluded": {
-      }
+      "excluded": {}
     },
     "Greenhouse/gongio": {
       "success": true,
@@ -248,8 +246,7 @@
       "matched": 0,
       "duplicates": 0,
       "added": 0,
-      "excluded": {
-      }
+      "excluded": {}
     },
     "Greenhouse/elastic": {
       "success": true,
@@ -405,9 +402,7 @@
       "website": "https://www.wiz.io/",
       "category": "תוכן וסושיאל",
       "summary": "We are looking for a Brand Designer Lead. In this role, you will oversee the creation of marketing materials across various fields, from strategic brand initiatives, presentations, and collaterals to booth designs for global events, social media, and Wiz-relat Lead, mentor, and inspire a team of brand designers, fostering a culture of creative excellence, collaboration, and continuous growth.",
-      "notices": [
-
-      ],
+      "notices": [],
       "requirements": null,
       "workCondition": null,
       "score": 75,
@@ -486,9 +481,7 @@
       "website": "https://www.airslate.com/",
       "category": "תוכן וסושיאל",
       "summary": "As Senior Content Manager, you will own content end to end, from brief to production, publishing, and optimization, working closely with the Principal Product Marketing Manager with direct line of sight into product strategy and launches. What you'll be working on:",
-      "notices": [
-
-      ],
+      "notices": [],
       "requirements": null,
       "workCondition": null,
       "score": 85,
@@ -567,9 +560,7 @@
       "website": "https://eleos.health/",
       "category": "חוויית עובד ותרבות",
       "summary": "Support key People processes including performance management, compensation cycles, talent reviews, engagement, and organizational changes. Help keep the People team’s priorities and projects organized, visible, and moving forward.",
-      "notices": [
-
-      ],
+      "notices": [],
       "requirements": "4+ years of experience in People Operations, HR Operations, project management, business operations, or a similar role. Exceptional organization and follow-through — you naturally keep track of details, owners, deadlines, and next steps.",
       "workCondition": null,
       "score": 85,
@@ -595,9 +586,7 @@
       "website": "https://www.similarweb.com/",
       "category": "חוויית עובד ותרבות",
       "summary": "Oversee the employee journey, addressing both professional and personal aspects to ensure a well-rounded and fulfilling experience, including full employee lifecycle management (from onboarding to offboarding). Manage ongoing employee experience touchpoints, including support for employees through meaningful life moments—from joyful occasions such as birthdays, weddings, and newborns to more sensitive times like illness and condolences - ensuring care, empathy, and a",
-      "notices": [
-
-      ],
+      "notices": [],
       "requirements": "At least 1 year of relevant experience as an Employee Experience Specialist and/or HR Administrator – advantage for experience in the high-tech industry. Flexibility and the ability to work in a fast-paced, entrepreneurial, and demanding environment.",
       "workCondition": "This position is part-time (50%) and requires on-site presence 5 days a week in half-day shifts.",
       "score": 85,
@@ -623,9 +612,7 @@
       "website": "https://semperis.com/",
       "category": "חוויית עובד ותרבות",
       "summary": "Support employee lifecycle processes, including onboarding, offboarding, employee changes, and documentation. We’re looking for an HR Generalist for a 12-month maternity leave replacement who brings together a strong people focus and a solid HR Operations mindset. In this role, you will support employees and managers with day-to-day HR needs while also taking ownershi",
-      "notices": [
-
-      ],
+      "notices": [],
       "requirements": "3+ years of experience in a similar role: Experience providing employee-focused HR support across the employee lifecycle.",
       "workCondition": null,
       "score": 75,
@@ -651,9 +638,7 @@
       "website": "https://semperis.com/",
       "category": "ניהול משרד ותפעול מקום העבודה",
       "summary": "We are looking for a highly organized and resourceful Office Manager to oversee all aspects of office operations and logistics. You will manage vendor relationships, facilities, supplies, employee services, and ensure that the office runs efficiently across mu Oversee day-to-day office operations, including supplies, equipment, and catering",
-      "notices": [
-
-      ],
+      "notices": [],
       "requirements": null,
       "workCondition": "Location: Israel – Onsite Ramat Gan- 5 days per week",
       "score": 85,
@@ -704,14 +689,12 @@
       "website": "https://www.riskified.com/",
       "category": "חוויית עובד ותרבות",
       "summary": "Coordinate sales enablement for partners and internal teams: playbooks, collateral, training and onboarding materials. As Partner Operations Manager, you’ll run the day-to-day operating engine of Riskified’s global Partnerships team. You’ll own the processes that keep our partner business moving, from opportunity tracking and reporting to contracting, revenue share and enablem",
-      "notices": [
-
-      ],
+      "notices": [],
       "requirements": "Must-Have Experience 4+ years in revenue operations, partner operations, sales operations or business operations, ideally in B2B SaaS, payments or fintech.",
       "workCondition": null,
       "score": 75,
       "match": "תחומי אחריות במודעה מצביעים על זיקה לתחום חוויית עובד, מעורבות עובדים ותפעול (65 נקודות) והמיקום במרכז (10 נקודות).",
-      "active": true
+      "active": false
     }
   ],
   "lastExecution": {
