@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "attemptedAt": "2026-12-05T16:47:59Z",
-  "lastSuccessfulAt": "2026-12-05T16:47:59Z",
+  "attemptedAt": "2026-12-06T16:45:44Z",
+  "lastSuccessfulAt": "2026-12-06T16:45:44Z",
   "sources": {
     "Greenhouse/wizinc": {
       "success": true,
@@ -31,12 +31,12 @@
     },
     "Greenhouse/catonetworks": {
       "success": true,
-      "read": 121,
+      "read": 120,
       "matched": 1,
       "duplicates": 1,
       "added": 0,
       "excluded": {
-        "unrelated_title": 112,
+        "unrelated_title": 111,
         "product_marketing": 3,
         "no_relevant_duties": 2,
         "location_outside_israel_or_unknown": 3
@@ -44,24 +44,23 @@
     },
     "Greenhouse/forter": {
       "success": true,
-      "read": 22,
+      "read": 21,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
         "unrelated_title": 20,
-        "no_relevant_duties": 1,
         "location_outside_israel_or_unknown": 1
       }
     },
     "Greenhouse/riskified": {
       "success": true,
-      "read": 47,
+      "read": 48,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 43,
+        "unrelated_title": 44,
         "location_outside_israel_or_unknown": 1,
         "no_relevant_duties": 2,
         "product_marketing": 1
@@ -69,24 +68,24 @@
     },
     "Greenhouse/similarweb": {
       "success": true,
-      "read": 51,
+      "read": 48,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 49,
+        "unrelated_title": 46,
         "location_outside_israel_or_unknown": 1,
         "no_relevant_duties": 1
       }
     },
     "Greenhouse/appsflyer": {
       "success": true,
-      "read": 50,
+      "read": 49,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 44,
+        "unrelated_title": 43,
         "location_outside_israel_or_unknown": 5,
         "product_marketing": 1
       }
@@ -129,18 +128,17 @@
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 9,
-        "product_marketing": 1
+        "unrelated_title": 10
       }
     },
     "Greenhouse/eleoshealth": {
       "success": true,
-      "read": 17,
+      "read": 18,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 15,
+        "unrelated_title": 16,
         "location_outside_israel_or_unknown": 1,
         "product_marketing": 1
       }
@@ -236,12 +234,12 @@
     },
     "Greenhouse/gongio": {
       "success": true,
-      "read": 76,
+      "read": 77,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 72,
+        "unrelated_title": 73,
         "location_outside_israel_or_unknown": 3,
         "product_marketing": 1
       }
@@ -257,24 +255,24 @@
     },
     "Greenhouse/elastic": {
       "success": true,
-      "read": 364,
+      "read": 366,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 352,
+        "unrelated_title": 354,
         "location_outside_israel_or_unknown": 11,
         "product_marketing": 1
       }
     },
     "Greenhouse/jfrog": {
       "success": true,
-      "read": 85,
+      "read": 87,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 76,
+        "unrelated_title": 78,
         "product_marketing": 5,
         "location_outside_israel_or_unknown": 3,
         "no_relevant_duties": 1
@@ -305,13 +303,14 @@
     },
     "Greenhouse/taboola": {
       "success": true,
-      "read": 30,
+      "read": 32,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 26,
+        "unrelated_title": 27,
         "location_outside_israel_or_unknown": 3,
+        "assistant_title": 1,
         "no_relevant_duties": 1
       }
     },
@@ -369,12 +368,12 @@
     },
     "Greenhouse/cymulate": {
       "success": true,
-      "read": 8,
+      "read": 7,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 7,
+        "unrelated_title": 6,
         "no_relevant_duties": 1
       }
     },
@@ -400,7 +399,7 @@
       "board": "wizinc",
       "sourceId": 4621708006,
       "discoveredAt": "2026-11-19T17:01:20Z",
-      "verifiedAt": "2026-12-05T16:47:59Z",
+      "verifiedAt": "2026-12-06T16:45:44Z",
       "publishedAt": "2025-12-01T04:31:36-05:00",
       "employmentType": null,
       "workSchedule": null,
@@ -481,7 +480,7 @@
       "board": "airslate",
       "sourceId": "65b92dec-8594-4b9e-afb0-59d79450f1ca",
       "discoveredAt": "2026-11-16T11:20:50Z",
-      "verifiedAt": "2026-12-05T16:47:59Z",
+      "verifiedAt": "2026-12-06T16:45:44Z",
       "publishedAt": null,
       "employmentType": null,
       "workSchedule": "Full-time",
@@ -509,7 +508,7 @@
       "board": "chamelio",
       "sourceId": "301a34e9-b79e-41ac-8f1f-d72381592196",
       "discoveredAt": "2026-11-16T09:09:40Z",
-      "verifiedAt": "2026-12-05T16:47:59Z",
+      "verifiedAt": "2026-12-06T16:45:44Z",
       "publishedAt": "2026-11-16T09:05:36.792+00:00",
       "employmentType": null,
       "workSchedule": "PartTime",
@@ -618,7 +617,7 @@
       "board": "semperis",
       "sourceId": "71a75c54-c53c-41bc-bbae-4109f0858009",
       "discoveredAt": "2026-11-15T15:33:57Z",
-      "verifiedAt": "2026-12-05T16:47:59Z",
+      "verifiedAt": "2026-12-06T16:45:44Z",
       "publishedAt": "2026-11-01T07:50:54.551+00:00",
       "employmentType": "החלפה לחופשת לידה",
       "workSchedule": "FullTime",
@@ -646,7 +645,7 @@
       "board": "catonetworks",
       "sourceId": 5054488101,
       "discoveredAt": "2026-12-01T17:53:55Z",
-      "verifiedAt": "2026-12-05T16:47:59Z",
+      "verifiedAt": "2026-12-06T16:45:44Z",
       "publishedAt": "2026-12-01T07:18:17-05:00",
       "employmentType": null,
       "workSchedule": null,
@@ -749,7 +748,7 @@
   "lastExecution": {
     "trigger": "scheduled",
     "outcome": "succeeded",
-    "finishedAt": "2026-12-05T16:48:12Z",
-    "runId": "bc45979a-4279-44c9-bc98-079af014c4cb"
+    "finishedAt": "2026-12-06T16:45:51Z",
+    "runId": "abf3a78e-d10e-4436-baf6-553b5c9ab7f3"
   }
 }
