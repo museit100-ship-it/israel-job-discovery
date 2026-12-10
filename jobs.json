@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "attemptedAt": "2026-12-09T17:26:45Z",
-  "lastSuccessfulAt": "2026-12-09T17:26:45Z",
+  "attemptedAt": "2026-12-10T17:30:40Z",
+  "lastSuccessfulAt": "2026-12-10T17:30:40Z",
   "sources": {
     "Greenhouse/wizinc": {
       "success": true,
-      "read": 86,
+      "read": 87,
       "matched": 1,
       "duplicates": 1,
       "added": 0,
       "excluded": {
-        "unrelated_title": 72,
+        "unrelated_title": 73,
         "no_relevant_duties": 1,
         "assistant_title": 3,
         "location_outside_israel_or_unknown": 5,
@@ -20,23 +20,24 @@
     },
     "Greenhouse/via": {
       "success": true,
-      "read": 180,
+      "read": 179,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 131,
-        "location_outside_israel_or_unknown": 49
+        "unrelated_title": 130,
+        "location_outside_israel_or_unknown": 48,
+        "no_relevant_duties": 1
       }
     },
     "Greenhouse/catonetworks": {
       "success": true,
-      "read": 118,
+      "read": 119,
       "matched": 1,
       "duplicates": 1,
       "added": 0,
       "excluded": {
-        "unrelated_title": 109,
+        "unrelated_title": 110,
         "product_marketing": 3,
         "no_relevant_duties": 2,
         "location_outside_israel_or_unknown": 3
@@ -55,12 +56,12 @@
     },
     "Greenhouse/riskified": {
       "success": true,
-      "read": 44,
+      "read": 46,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 41,
+        "unrelated_title": 43,
         "location_outside_israel_or_unknown": 1,
         "no_relevant_duties": 1,
         "product_marketing": 1
@@ -80,12 +81,12 @@
     },
     "Greenhouse/appsflyer": {
       "success": true,
-      "read": 46,
+      "read": 45,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 41,
+        "unrelated_title": 40,
         "location_outside_israel_or_unknown": 4,
         "product_marketing": 1
       }
@@ -166,25 +167,25 @@
     },
     "Ashby/voodoo": {
       "success": true,
-      "read": 102,
+      "read": 101,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 87,
+        "unrelated_title": 86,
         "location_outside_israel_or_unknown": 15
       }
     },
     "Greenhouse/2k": {
       "success": true,
-      "read": 80,
+      "read": 77,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 75,
-        "product_marketing": 2,
-        "location_outside_israel_or_unknown": 3
+        "unrelated_title": 73,
+        "location_outside_israel_or_unknown": 3,
+        "product_marketing": 1
       }
     },
     "Greenhouse/neosecurityinc": {
@@ -193,12 +194,12 @@
     },
     "Greenhouse/torq": {
       "success": true,
-      "read": 35,
+      "read": 36,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 34,
+        "unrelated_title": 35,
         "location_outside_israel_or_unknown": 1
       }
     },
@@ -225,12 +226,12 @@
     },
     "Greenhouse/gongio": {
       "success": true,
-      "read": 76,
+      "read": 72,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 72,
+        "unrelated_title": 68,
         "location_outside_israel_or_unknown": 3,
         "product_marketing": 1
       }
@@ -246,24 +247,24 @@
     },
     "Greenhouse/elastic": {
       "success": true,
-      "read": 353,
+      "read": 343,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 342,
+        "unrelated_title": 332,
         "location_outside_israel_or_unknown": 10,
         "product_marketing": 1
       }
     },
     "Greenhouse/jfrog": {
       "success": true,
-      "read": 87,
+      "read": 88,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 78,
+        "unrelated_title": 79,
         "product_marketing": 5,
         "location_outside_israel_or_unknown": 4
       }
@@ -280,10 +281,10 @@
     },
     "Greenhouse/fireblocks": {
       "success": true,
-      "read": 35,
-      "matched": 0,
+      "read": 36,
+      "matched": 1,
       "duplicates": 0,
-      "added": 0,
+      "added": 1,
       "excluded": {
         "unrelated_title": 29,
         "location_outside_israel_or_unknown": 2,
@@ -293,14 +294,13 @@
     },
     "Greenhouse/taboola": {
       "success": true,
-      "read": 23,
+      "read": 22,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
         "unrelated_title": 19,
-        "location_outside_israel_or_unknown": 3,
-        "assistant_title": 1
+        "location_outside_israel_or_unknown": 3
       }
     },
     "Lever/tonkean": {
@@ -315,22 +315,22 @@
     },
     "Lever/lendbuzz": {
       "success": true,
-      "read": 54,
+      "read": 53,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 54
+        "unrelated_title": 53
       }
     },
     "Lever/airslate": {
       "success": true,
-      "read": 16,
+      "read": 15,
       "matched": 1,
       "duplicates": 1,
       "added": 0,
       "excluded": {
-        "unrelated_title": 14,
+        "unrelated_title": 13,
         "product_marketing": 1
       }
     },
@@ -368,12 +368,12 @@
     },
     "Ashby/pointfive": {
       "success": true,
-      "read": 8,
+      "read": 9,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 8
+        "unrelated_title": 9
       }
     }
   },
@@ -388,7 +388,7 @@
       "board": "wizinc",
       "sourceId": 4621708006,
       "discoveredAt": "2026-11-19T17:01:20Z",
-      "verifiedAt": "2026-12-09T17:26:45Z",
+      "verifiedAt": "2026-12-10T17:30:40Z",
       "publishedAt": "2025-12-01T04:31:36-05:00",
       "employmentType": null,
       "workSchedule": null,
@@ -469,7 +469,7 @@
       "board": "airslate",
       "sourceId": "65b92dec-8594-4b9e-afb0-59d79450f1ca",
       "discoveredAt": "2026-11-16T11:20:50Z",
-      "verifiedAt": "2026-12-09T17:26:45Z",
+      "verifiedAt": "2026-12-10T17:30:40Z",
       "publishedAt": null,
       "employmentType": null,
       "workSchedule": "Full-time",
@@ -489,7 +489,7 @@
     },
     {
       "id": "9844decd47ac638521bd727e",
-      "title": "Office Admin & Operations Manager (part time)",
+      "title": "Office Admin & Operations Manager",
       "company": "Chamelio",
       "location": "Tel Aviv",
       "url": "https://jobs.ashbyhq.com/chamelio/301a34e9-b79e-41ac-8f1f-d72381592196",
@@ -497,7 +497,7 @@
       "board": "chamelio",
       "sourceId": "301a34e9-b79e-41ac-8f1f-d72381592196",
       "discoveredAt": "2026-11-16T09:09:40Z",
-      "verifiedAt": "2026-12-09T17:26:45Z",
+      "verifiedAt": "2026-12-10T17:30:40Z",
       "publishedAt": "2026-11-16T09:05:36.792+00:00",
       "employmentType": null,
       "workSchedule": "PartTime",
@@ -606,7 +606,7 @@
       "board": "semperis",
       "sourceId": "71a75c54-c53c-41bc-bbae-4109f0858009",
       "discoveredAt": "2026-11-15T15:33:57Z",
-      "verifiedAt": "2026-12-09T17:26:45Z",
+      "verifiedAt": "2026-12-10T17:30:40Z",
       "publishedAt": "2026-11-01T07:50:54.551+00:00",
       "employmentType": "החלפה לחופשת לידה",
       "workSchedule": "FullTime",
@@ -634,7 +634,7 @@
       "board": "catonetworks",
       "sourceId": 5054488101,
       "discoveredAt": "2026-12-01T17:53:55Z",
-      "verifiedAt": "2026-12-09T17:26:45Z",
+      "verifiedAt": "2026-12-10T17:30:40Z",
       "publishedAt": "2026-12-01T07:18:17-05:00",
       "employmentType": null,
       "workSchedule": null,
@@ -706,6 +706,34 @@
       "active": false
     },
     {
+      "id": "f6a726e9c8377a88a6af79a1",
+      "title": "People Operations Manager (Fixed-Term Contract, 1 Year)",
+      "company": "Fireblocks",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel; United Kingdom",
+      "url": "https://www.fireblocks.com/careers/position?gh_jid=4735258006",
+      "source": "Greenhouse",
+      "board": "fireblocks",
+      "sourceId": 4735258006,
+      "discoveredAt": "2026-12-10T17:30:40Z",
+      "verifiedAt": "2026-12-10T17:30:40Z",
+      "publishedAt": "2026-12-09T13:51:52-05:00",
+      "employmentType": "חוזה לתקופה מוגדרת",
+      "workSchedule": null,
+      "industry": "פינטק",
+      "companyDescription": "מפתחת תשתית להעברה, שמירה וניהול של נכסים דיגיטליים.",
+      "website": "https://fireblocks.com/",
+      "category": "חוויית עובד ותרבות",
+      "summary": "Own HiBob as the system of record: owning the full employee lifecycle from onboarding to offboarding, create and maintain employee profiles, manage reporting and workflows. Lead the People Operations AI roadmap, proactively identifying and implementing AI tools that improve efficiency across the function.",
+      "notices": [
+
+      ],
+      "requirements": "5+ years of experience in People Operations, HR Operations, or a similar role Expert-level proficiency in HiBob (non-negotiable)",
+      "workCondition": null,
+      "score": 85,
+      "match": "כותרת המשרה מצביעים על זיקה לתחום חוויית עובד, מעורבות עובדים ותפעול (75 נקודות) והמיקום במרכז (10 נקודות).",
+      "active": true
+    },
+    {
       "id": "ffa8d516c2b46e87fb8fac60",
       "title": "Partner Enablement & Operations Manager",
       "company": "Riskified",
@@ -737,7 +765,7 @@
   "lastExecution": {
     "trigger": "scheduled",
     "outcome": "failed",
-    "finishedAt": "2026-12-09T17:26:54Z",
-    "runId": "225e2ff8-8475-4ea4-a68d-78469affb3df"
+    "finishedAt": "2026-12-10T17:30:55Z",
+    "runId": "ceed3fc2-13b8-4cd5-879e-6a2064d1e452"
   }
 }
