@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "attemptedAt": "2026-12-13T17:04:43Z",
-  "lastSuccessfulAt": "2026-12-13T17:04:43Z",
+  "attemptedAt": "2026-12-14T17:35:33Z",
+  "lastSuccessfulAt": "2026-12-14T17:35:33Z",
   "sources": {
     "Greenhouse/wizinc": {
       "success": true,
-      "read": 86,
+      "read": 84,
       "matched": 1,
       "duplicates": 1,
       "added": 0,
       "excluded": {
-        "unrelated_title": 72,
+        "unrelated_title": 70,
         "no_relevant_duties": 1,
         "assistant_title": 3,
         "location_outside_israel_or_unknown": 5,
@@ -20,24 +20,24 @@
     },
     "Greenhouse/via": {
       "success": true,
-      "read": 180,
+      "read": 178,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 132,
+        "unrelated_title": 130,
         "location_outside_israel_or_unknown": 47,
         "no_relevant_duties": 1
       }
     },
     "Greenhouse/catonetworks": {
       "success": true,
-      "read": 120,
+      "read": 117,
       "matched": 1,
       "duplicates": 1,
       "added": 0,
       "excluded": {
-        "unrelated_title": 111,
+        "unrelated_title": 108,
         "product_marketing": 3,
         "no_relevant_duties": 2,
         "location_outside_israel_or_unknown": 3
@@ -56,12 +56,12 @@
     },
     "Greenhouse/riskified": {
       "success": true,
-      "read": 49,
+      "read": 48,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 46,
+        "unrelated_title": 45,
         "location_outside_israel_or_unknown": 1,
         "no_relevant_duties": 1,
         "product_marketing": 1
@@ -81,14 +81,13 @@
     },
     "Greenhouse/appsflyer": {
       "success": true,
-      "read": 44,
+      "read": 47,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 39,
-        "location_outside_israel_or_unknown": 4,
-        "product_marketing": 1
+        "unrelated_title": 43,
+        "location_outside_israel_or_unknown": 4
       }
     },
     "Ashby/deel": {
@@ -155,36 +154,35 @@
     },
     "Ashby/chamelio": {
       "success": true,
-      "read": 17,
+      "read": 13,
       "matched": 1,
       "duplicates": 1,
       "added": 0,
       "excluded": {
-        "unrelated_title": 14,
-        "product_marketing": 1,
-        "no_relevant_duties": 1
+        "unrelated_title": 11,
+        "product_marketing": 1
       }
     },
     "Ashby/voodoo": {
       "success": true,
-      "read": 103,
+      "read": 100,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 89,
+        "unrelated_title": 86,
         "location_outside_israel_or_unknown": 14
       }
     },
     "Greenhouse/2k": {
       "success": true,
-      "read": 78,
+      "read": 74,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 73,
-        "location_outside_israel_or_unknown": 3,
+        "unrelated_title": 70,
+        "location_outside_israel_or_unknown": 2,
         "assistant_title": 1,
         "product_marketing": 1
       }
@@ -195,12 +193,13 @@
     },
     "Greenhouse/torq": {
       "success": true,
-      "read": 37,
+      "read": 40,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 36,
+        "unrelated_title": 38,
+        "assistant_title": 1,
         "location_outside_israel_or_unknown": 1
       }
     },
@@ -248,24 +247,24 @@
     },
     "Greenhouse/elastic": {
       "success": true,
-      "read": 341,
+      "read": 333,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 330,
+        "unrelated_title": 322,
         "location_outside_israel_or_unknown": 10,
         "product_marketing": 1
       }
     },
     "Greenhouse/jfrog": {
       "success": true,
-      "read": 86,
+      "read": 91,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 74,
+        "unrelated_title": 79,
         "product_marketing": 5,
         "location_outside_israel_or_unknown": 7
       }
@@ -282,26 +281,27 @@
     },
     "Greenhouse/fireblocks": {
       "success": true,
-      "read": 36,
+      "read": 41,
       "matched": 1,
       "duplicates": 1,
       "added": 0,
       "excluded": {
-        "unrelated_title": 29,
-        "location_outside_israel_or_unknown": 2,
+        "location_outside_israel_or_unknown": 3,
+        "unrelated_title": 33,
         "no_relevant_duties": 1,
         "product_marketing": 3
       }
     },
     "Greenhouse/taboola": {
       "success": true,
-      "read": 23,
+      "read": 24,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 19,
-        "location_outside_israel_or_unknown": 4
+        "unrelated_title": 20,
+        "location_outside_israel_or_unknown": 3,
+        "no_relevant_duties": 1
       }
     },
     "Lever/tonkean": {
@@ -326,12 +326,12 @@
     },
     "Lever/airslate": {
       "success": true,
-      "read": 15,
+      "read": 14,
       "matched": 1,
       "duplicates": 1,
       "added": 0,
       "excluded": {
-        "unrelated_title": 13,
+        "unrelated_title": 12,
         "product_marketing": 1
       }
     },
@@ -369,12 +369,12 @@
     },
     "Ashby/pointfive": {
       "success": true,
-      "read": 9,
+      "read": 8,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 9
+        "unrelated_title": 8
       }
     }
   },
@@ -389,7 +389,7 @@
       "board": "wizinc",
       "sourceId": 4621708006,
       "discoveredAt": "2026-11-19T17:01:20Z",
-      "verifiedAt": "2026-12-13T17:04:43Z",
+      "verifiedAt": "2026-12-14T17:35:33Z",
       "publishedAt": "2025-12-01T04:31:36-05:00",
       "employmentType": null,
       "workSchedule": null,
@@ -470,7 +470,7 @@
       "board": "airslate",
       "sourceId": "65b92dec-8594-4b9e-afb0-59d79450f1ca",
       "discoveredAt": "2026-11-16T11:20:50Z",
-      "verifiedAt": "2026-12-13T17:04:43Z",
+      "verifiedAt": "2026-12-14T17:35:33Z",
       "publishedAt": null,
       "employmentType": null,
       "workSchedule": "Full-time",
@@ -498,7 +498,7 @@
       "board": "chamelio",
       "sourceId": "301a34e9-b79e-41ac-8f1f-d72381592196",
       "discoveredAt": "2026-11-16T09:09:40Z",
-      "verifiedAt": "2026-12-13T17:04:43Z",
+      "verifiedAt": "2026-12-14T17:35:33Z",
       "publishedAt": "2026-11-16T09:05:36.792+00:00",
       "employmentType": null,
       "workSchedule": "PartTime",
@@ -607,7 +607,7 @@
       "board": "semperis",
       "sourceId": "71a75c54-c53c-41bc-bbae-4109f0858009",
       "discoveredAt": "2026-11-15T15:33:57Z",
-      "verifiedAt": "2026-12-13T17:04:43Z",
+      "verifiedAt": "2026-12-14T17:35:33Z",
       "publishedAt": "2026-11-01T07:50:54.551+00:00",
       "employmentType": "החלפה לחופשת לידה",
       "workSchedule": "FullTime",
@@ -635,7 +635,7 @@
       "board": "catonetworks",
       "sourceId": 5054488101,
       "discoveredAt": "2026-12-01T17:53:55Z",
-      "verifiedAt": "2026-12-13T17:04:43Z",
+      "verifiedAt": "2026-12-14T17:35:33Z",
       "publishedAt": "2026-12-01T07:18:17-05:00",
       "employmentType": null,
       "workSchedule": null,
@@ -716,7 +716,7 @@
       "board": "fireblocks",
       "sourceId": 4735258006,
       "discoveredAt": "2026-12-10T17:30:40Z",
-      "verifiedAt": "2026-12-13T17:04:43Z",
+      "verifiedAt": "2026-12-14T17:35:33Z",
       "publishedAt": "2026-12-09T13:51:52-05:00",
       "employmentType": "חוזה לתקופה מוגדרת",
       "workSchedule": null,
@@ -766,7 +766,7 @@
   "lastExecution": {
     "trigger": "scheduled",
     "outcome": "failed",
-    "finishedAt": "2026-12-13T17:04:53Z",
-    "runId": "97eda2ef-a622-453d-a6dd-679c820918d7"
+    "finishedAt": "2026-12-14T17:35:44Z",
+    "runId": "6be3c611-9365-4391-b25c-6216e58eecc6"
   }
 }
