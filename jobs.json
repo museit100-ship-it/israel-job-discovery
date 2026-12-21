@@ -759,8 +759,8 @@
   ],
   "lastExecution": {
     "trigger": "scheduled",
-    "outcome": "failed",
-    "finishedAt": "2026-12-20T19:54:06Z",
-    "runId": "295718c9-ae67-4b33-b430-3dd7a85f7ee1"
+    "outcome": "skipped",
+    "finishedAt": "2026-12-21T22:54:48Z",
+    "message": "Database guard denied execution; quota, time window, or an active run."
   }
 }
