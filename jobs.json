@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "attemptedAt": "2026-12-24T21:13:15Z",
-  "lastSuccessfulAt": "2026-12-24T21:13:15Z",
+  "attemptedAt": "2026-12-25T21:14:35Z",
+  "lastSuccessfulAt": "2026-12-25T21:14:35Z",
   "sources": {
     "Greenhouse/wizinc": {
       "success": true,
@@ -79,12 +79,12 @@
     },
     "Greenhouse/appsflyer": {
       "success": true,
-      "read": 42,
+      "read": 41,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 39,
+        "unrelated_title": 38,
         "location_outside_israel_or_unknown": 3
       }
     },
@@ -215,13 +215,13 @@
     },
     "Greenhouse/gongio": {
       "success": true,
-      "read": 64,
+      "read": 63,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
         "unrelated_title": 59,
-        "location_outside_israel_or_unknown": 4,
+        "location_outside_israel_or_unknown": 3,
         "product_marketing": 1
       }
     },
@@ -461,7 +461,7 @@
       "board": "airslate",
       "sourceId": "65b92dec-8594-4b9e-afb0-59d79450f1ca",
       "discoveredAt": "2026-11-16T11:20:50Z",
-      "verifiedAt": "2026-12-24T21:13:15Z",
+      "verifiedAt": "2026-12-25T21:14:35Z",
       "publishedAt": null,
       "employmentType": null,
       "workSchedule": "Full-time",
@@ -489,7 +489,7 @@
       "board": "chamelio",
       "sourceId": "301a34e9-b79e-41ac-8f1f-d72381592196",
       "discoveredAt": "2026-11-16T09:09:40Z",
-      "verifiedAt": "2026-12-24T21:13:15Z",
+      "verifiedAt": "2026-12-25T21:14:35Z",
       "publishedAt": "2026-11-16T09:05:36.792+00:00",
       "employmentType": null,
       "workSchedule": "PartTime",
@@ -626,7 +626,7 @@
       "board": "catonetworks",
       "sourceId": 5054488101,
       "discoveredAt": "2026-12-01T17:53:55Z",
-      "verifiedAt": "2026-12-24T21:13:15Z",
+      "verifiedAt": "2026-12-25T21:14:35Z",
       "publishedAt": "2026-12-01T07:18:17-05:00",
       "employmentType": null,
       "workSchedule": null,
@@ -707,7 +707,7 @@
       "board": "fireblocks",
       "sourceId": 4735258006,
       "discoveredAt": "2026-12-10T17:30:40Z",
-      "verifiedAt": "2026-12-24T21:13:15Z",
+      "verifiedAt": "2026-12-25T21:14:35Z",
       "publishedAt": "2026-12-09T13:51:52-05:00",
       "employmentType": "חוזה לתקופה מוגדרת",
       "workSchedule": null,
@@ -757,7 +757,7 @@
   "lastExecution": {
     "trigger": "scheduled",
     "outcome": "failed",
-    "finishedAt": "2026-12-24T21:13:20Z",
-    "runId": "438081b8-6298-45d3-b7d7-a3d0d4d03582"
+    "finishedAt": "2026-12-25T21:14:40Z",
+    "runId": "a9d22f1f-0dda-4de7-b4bb-07a5213a0d37"
   }
 }
