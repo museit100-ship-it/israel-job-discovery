@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "attemptedAt": "2026-12-26T20:00:07Z",
-  "lastSuccessfulAt": "2026-12-26T20:00:07Z",
+  "attemptedAt": "2026-12-27T20:30:42Z",
+  "lastSuccessfulAt": "2026-12-27T20:30:42Z",
   "sources": {
     "Greenhouse/wizinc": {
       "success": true,
-      "read": 80,
+      "read": 79,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 64,
+        "unrelated_title": 63,
         "location_outside_israel_or_unknown": 7,
         "no_relevant_duties": 2,
         "assistant_title": 3,
@@ -56,12 +56,12 @@
     },
     "Greenhouse/riskified": {
       "success": true,
-      "read": 46,
+      "read": 48,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 41,
+        "unrelated_title": 43,
         "location_outside_israel_or_unknown": 3,
         "no_relevant_duties": 1,
         "product_marketing": 1
@@ -79,12 +79,12 @@
     },
     "Greenhouse/appsflyer": {
       "success": true,
-      "read": 41,
+      "read": 39,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 38,
+        "unrelated_title": 36,
         "location_outside_israel_or_unknown": 3
       }
     },
@@ -126,12 +126,12 @@
     },
     "Greenhouse/eleoshealth": {
       "success": true,
-      "read": 16,
+      "read": 14,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 16
+        "unrelated_title": 14
       }
     },
     "Greenhouse/honeycombinsurance": {
@@ -147,13 +147,12 @@
     },
     "Ashby/chamelio": {
       "success": true,
-      "read": 13,
-      "matched": 1,
-      "duplicates": 1,
+      "read": 11,
+      "matched": 0,
+      "duplicates": 0,
       "added": 0,
       "excluded": {
         "unrelated_title": 10,
-        "product_marketing": 1,
         "location_outside_israel_or_unknown": 1
       }
     },
@@ -199,12 +198,12 @@
     },
     "Greenhouse/axonius": {
       "success": true,
-      "read": 18,
+      "read": 19,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 16,
+        "unrelated_title": 17,
         "assistant_title": 1,
         "no_relevant_duties": 1
       }
@@ -236,12 +235,12 @@
     },
     "Greenhouse/elastic": {
       "success": true,
-      "read": 316,
+      "read": 315,
       "matched": 0,
       "duplicates": 0,
       "added": 0,
       "excluded": {
-        "unrelated_title": 292,
+        "unrelated_title": 291,
         "location_outside_israel_or_unknown": 22,
         "product_marketing": 1,
         "no_relevant_duties": 1
@@ -461,7 +460,7 @@
       "board": "airslate",
       "sourceId": "65b92dec-8594-4b9e-afb0-59d79450f1ca",
       "discoveredAt": "2026-11-16T11:20:50Z",
-      "verifiedAt": "2026-12-26T20:00:07Z",
+      "verifiedAt": "2026-12-27T20:30:42Z",
       "publishedAt": null,
       "employmentType": null,
       "workSchedule": "Full-time",
@@ -505,7 +504,7 @@
       "workCondition": null,
       "score": 85,
       "match": "כותרת המשרה מצביעים על זיקה לתחום תפעול מקום העבודה ותיאום יוזמות (75 נקודות) והמיקום במרכז (10 נקודות).",
-      "active": true
+      "active": false
     },
     {
       "id": "a6d93e4c081d2570f9a759d6",
@@ -626,7 +625,7 @@
       "board": "catonetworks",
       "sourceId": 5054488101,
       "discoveredAt": "2026-12-01T17:53:55Z",
-      "verifiedAt": "2026-12-26T20:00:07Z",
+      "verifiedAt": "2026-12-27T20:30:42Z",
       "publishedAt": "2026-12-01T07:18:17-05:00",
       "employmentType": null,
       "workSchedule": null,
@@ -707,7 +706,7 @@
       "board": "fireblocks",
       "sourceId": 4735258006,
       "discoveredAt": "2026-12-10T17:30:40Z",
-      "verifiedAt": "2026-12-26T20:00:07Z",
+      "verifiedAt": "2026-12-27T20:30:42Z",
       "publishedAt": "2026-12-09T13:51:52-05:00",
       "employmentType": "חוזה לתקופה מוגדרת",
       "workSchedule": null,
@@ -757,7 +756,7 @@
   "lastExecution": {
     "trigger": "scheduled",
     "outcome": "failed",
-    "finishedAt": "2026-12-26T20:00:15Z",
-    "runId": "dc74a95b-e199-4d26-a8f4-b68e36f1c9af"
+    "finishedAt": "2026-12-27T20:30:55Z",
+    "runId": "5bba877c-de7e-48bd-bd4c-f280bcc2eb55"
   }
 }
